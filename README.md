@@ -4,9 +4,6 @@
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0D2137,100:00D9FF&height=200&section=header&text=Hamdi%20Shehab&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Front-End%20Developer%20%7C%20React.js%20%26%20Next.js%20%7C%20TypeScript&descAlignY=58&descSize=16&animation=fadeIn" width="100%" /> -->
-
 <!-- TYPING SVG -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&lines=7%2B+production+web+apps+shipped+%F0%9F%9A%80;React.js+%26+Next.js+%7C+TypeScript+%7C+TailwindCSS;Bilingual+RTL+interfaces+%7C+Performance+nerd;Available+for+remote+opportunities+%F0%9F%8C%8D" alt="Typing SVG" />
 
@@ -44,10 +41,20 @@ const hamdi = {
   location:   "Kafr El-Sheikh, Egypt 🇪🇬  →  open to remote",
   education:  "B.Sc. CS @ Kafr El-Sheikh University (GPA 3.4 / 4.0, Jun 2026)",
   experience: "1+ year · 7+ production apps shipped",
+  softSkills: ["Collaboration", "Clear Communication", "Problem-Solving", "Adaptability"],
   superpower: ["Bilingual RTL/LTR", "Design → Production"],
   contact:    "7amdishehab@gmail.com",
 };
 ```
+
+---
+
+## 🎯 Highlights
+
+- 🚀 Shipped **7+ production web apps** end-to-end — e-commerce, ERP, SaaS, and AI-powered platforms
+- ⚡ Optimized a 10,000-row data table from ~4s to **under 200ms** (95%+ improvement) using `react-window`, `React.memo`, and `useCallback`
+- 🌍 Built **bilingual Arabic/English (RTL/LTR)** interfaces across every production project
+- 🤝 Led frontend delivery solo on a 3-person agency team, coordinating directly with backend and clients
 
 ---
 
@@ -107,7 +114,7 @@ const hamdi = {
     <td width="50%" valign="top">
       <h3>🛍️ <a href="https://3otor.shop">3OTOR</a></h3>
       <p><b>Luxury Fragrance E-Commerce Platform</b></p>
-      <p>Full shopping experience — product filtering, wishlist, cart, checkout, orders & returns. Admin dashboard with promotions, shipping controls & Recharts analytics.</p>
+      <p>Full shopping experience — product filtering, wishlist, cart, checkout, orders & returns. Admin dashboard with sales analytics via Recharts. Applied SEO best practices and clean URL architecture. Live and currently serving real traffic.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -119,7 +126,7 @@ const hamdi = {
     <td width="50%" valign="top">
       <h3>💹 <a href="https://egy-finance.vercel.app/">EgyFinance</a></h3>
       <p><b>AI-Powered Financial Dashboard</b></p>
-      <p>Bilingual financial intelligence platform with live currencies, stocks, gold & crypto via 4 APIs. AI chat powered by Gemini for contextual market summaries.</p>
+      <p>Bilingual financial intelligence platform integrating 4 financial APIs for real-time currency, stock, gold & crypto data, plus an AI chat assistant (Gemini API) for market insights. Multi-source fallback strategy for high data uptime.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js_15-000?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -133,7 +140,7 @@ const hamdi = {
     <td width="50%" valign="top">
       <h3>🧪 <a href="https://test-gen-mauve.vercel.app/">TestGen</a></h3>
       <p><b>AI-Powered Test Case Generator</b></p>
-      <p>SaaS product converting natural language requirements into structured QA test cases. Full flow: requirement upload → AI analysis → generation → PDF/Excel export.</p>
+      <p>SaaS product converting natural language requirements into structured QA test cases. Full flow: requirement upload → AI analysis → generation → PDF/Excel export. Built as a graduation capstone project with a cross-functional team.</p>
       <p>
         <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -145,7 +152,7 @@ const hamdi = {
     <td width="50%" valign="top">
       <h3>🏢 <a href="https://www.devlance.software/">DevLance</a></h3>
       <p><b>Software Agency Website</b></p>
-      <p>Production agency site built as frontend lead in a 3-person team. Bilingual RTL/LTR, DotLottie animated hero, Swiper carousels, JSON-LD SEO, Resend contact form.</p>
+      <p>Production agency site — led frontend delivery solo from design handoff to production, coordinating daily with a backend developer across a 3-person team. Bilingual RTL/LTR, DotLottie animated hero, multilingual SEO (JSON-LD).</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -159,7 +166,7 @@ const hamdi = {
     <td width="50%" valign="top">
       <h3>🎓 <a href="https://edraak-seven.vercel.app/">Edraak</a></h3>
       <p><b>Educational Management System</b></p>
-      <p>Integrated academic platform — attendance, grading, drag-and-drop scheduling (DnD Kit), QR student IDs, role-based access for admins, teachers & parents.</p>
+      <p>Integrated academic platform — attendance tracking, performance monitoring, role-based grading for admins, teachers & parents. Drag-and-drop scheduling (DnD Kit) and QR-based student ID generation, coordinated across 3 distinct user roles.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -171,7 +178,7 @@ const hamdi = {
     <td width="50%" valign="top">
       <h3>🟣 <a href="https://smart-moon-erp.vercel.app">Smart Moon ERP</a></h3>
       <p><b>Enterprise Resource Planning System</b></p>
-      <p>Full-scale ERP for SMBs — inventory, POS, accounting, HR & analytics.</p>
+      <p>Full-scale ERP for SMBs — inventory, POS, accounting, HR & analytics. Optimized rendering of a 10,000-row table from ~4s to under 200ms (95%+ improvement) using react-window, React.memo, and useCallback.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" />
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -189,10 +196,6 @@ const hamdi = {
 
 <div align="center">
 
- 
-
-  <br/><br/>
-
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=7amdishehab&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF&stroke=0D1117" width="70%" />
 
   <br/><br/>
@@ -203,12 +206,13 @@ const hamdi = {
 
 ---
 
-## 🎓 Training
+## 🎓 Education & Training
 
 <div align="center">
 
-| 🏛️ Program | ⏱️ Hours | 📚 Focus |
+| 🏛️ Institution | ⏱️ Duration | 📚 Focus |
 |:---|:---:|:---|
+| **Kafr El-Sheikh University** — B.Sc. Computer Science | Sep 2022 – Jun 2026 | GPA 3.4/4.0 |
 | **ITI Tanta** — Front-End Development | 120h | HTML5, CSS3, JS (ES6+), Bootstrap, Tailwind CSS, React |
 | **ITI Beni Suef** — Front-End Development | 90h | HTML5, CSS3, JS (ES6+), TypeScript, Bootstrap, React |
 | **IEEE Kafr El-Sheikh** — Web Foundations | — | HTML5, CSS3, JavaScript (ES6+) |
