@@ -10,7 +10,7 @@
 <br/>
 
 <!-- CONTACT BADGES -->
-<a href="https://hamdishehab.dev" target="_blank">
+<a href="https://hamdi-shehab.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&labelColor=0D1117" />
 </a>
 &nbsp;
